@@ -1,0 +1,37 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+client/dist/
+.env
+*.log
+.DS_Store
+server/data/
+# Secrets
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.pem
+*.key
+
+# Dependencies and build files
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+
+clone-data/
+
+node_modules/
+.env
+.env.*
+!.env.example
+*.session
+*.session-*
+*.key
+*.pem
+cookies.txt
+__pycache__/
+.venv/
